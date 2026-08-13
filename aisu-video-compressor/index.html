@@ -82,7 +82,7 @@
   <div class="container">
 
     <h1>Privacy Policy — Aisu Video Compressor</h1>
-    <p class="meta">Last updated: April 20, 2026 &nbsp;·&nbsp; Developer: Aisu &nbsp;·&nbsp; Contact: <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a></p>
+    <p class="meta">Last updated: August 13, 2026 &nbsp;·&nbsp; Developer: Aisu &nbsp;·&nbsp; Contact: <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a></p>
 
     <!-- 1 -->
     <h2>1. Introduction</h2>
@@ -92,12 +92,14 @@
     <!-- 2 -->
     <h2>2. Data We Collect</h2>
 
-    <h3>a) Crash &amp; Diagnostic Data — Firebase Crashlytics (optional, consent-based)</h3>
-    <p>If you grant consent in <em>Settings → Privacy &amp; Data</em>, we collect anonymised crash reports including device model, OS version, app version, and error stack traces. No video content, file names, or personally identifiable information is included.</p>
+    <h3>a) Crash &amp; Diagnostic Data — Firebase Crashlytics</h3>
+    <p>We collect anonymised crash reports including device model, OS version, app version, and error stack traces. No video content, file names, or personally identifiable information is included.</p>
+    <p><strong>Consent:</strong> In regions where no consent framework requires prior opt-in (most countries), crash reporting is enabled by default. In regions where consent is legally required — such as the EEA, the UK, and Switzerland — it stays off until you choose to enable it. You can turn it off (or on) at any time in <em>Settings → Privacy &amp; Data</em>. Turning it off stops all future collection.</p>
     <p><strong>Purpose:</strong> bug diagnosis and app stability improvements.</p>
 
-    <h3>b) Usage Analytics — Firebase Analytics (optional, consent-based)</h3>
-    <p>If you grant consent in <em>Settings → Privacy &amp; Data</em>, we collect anonymised usage events such as which features you use and session duration. No video content or personally identifiable information is included.</p>
+    <h3>b) Usage Analytics — Firebase Analytics</h3>
+    <p>We collect anonymised usage events — such as which features you open, how far you get through compressing a video, and session duration — together with an approximate, city-level location that Google derives from your IP address. No video content, file names, or personally identifiable information is included.</p>
+    <p><strong>Consent:</strong> the same regional model as crash reporting above — enabled by default where no consent framework requires opt-in, off until you enable it where consent is legally required, and switchable at any time in <em>Settings → Privacy &amp; Data</em>.</p>
     <p><strong>Purpose:</strong> understanding which features are most useful so we can improve the app.</p>
 
     <h3>c) Advertising Identifiers — Google AdMob / Google UMP (consent-based)</h3>
@@ -105,9 +107,13 @@
     <p>You can change your ad preferences at any time via <em>Settings → Privacy &amp; Data → Manage Ad Preferences</em>.</p>
 
     <h3>d) Purchase Information — Google Play Billing</h3>
-    <p>If you purchase a Premium subscription, the transaction is processed entirely by Google Play. We receive only a confirmation of active purchase status. We never receive or store your payment details.</p>
+    <p>If you buy Premium (a one-time purchase, not a subscription), the transaction is processed entirely by Google Play. We receive only a confirmation of your active purchase status. We never receive or store your payment details.</p>
 
-    <h3>e) Locally Stored Data</h3>
+    <h3>e) Your Videos and Their Metadata — Processed On-Device Only</h3>
+    <p>The app reads the videos you select so it can compress or stabilize them, and — where you have granted media-location access — it can read a video's embedded location tag so it can preserve that information in the output file. All of this happens entirely on your device. Your videos, their contents, and their metadata are <strong>never</strong> uploaded to us or to any third party.</p>
+    <p>When you ask the app to free up space, it can move your <em>original</em> videos to your device's system trash. This is a local action performed through Android; trashed videos remain recoverable in your gallery's trash for about 30 days, and nothing is transmitted off the device.</p>
+
+    <h3>f) Locally Stored App Data</h3>
     <p>Video file names, sizes, compression results, and history records are stored only in a local database on your device. This data is never transmitted to our servers or any third party. You can delete all history at any time via <em>Settings → Privacy &amp; Data → Delete All History</em>.</p>
 
     <!-- 3 -->
@@ -117,6 +123,7 @@
       <li><strong>Analytics events</strong> → understand feature usage and improve the app</li>
       <li><strong>Ad identifiers</strong> → serve advertisements (based on your consent choice)</li>
       <li><strong>Purchase status</strong> → unlock Premium features</li>
+      <li><strong>Your selected videos</strong> → compressed or stabilized on your device only; never uploaded</li>
       <li><strong>Local compression data</strong> → show your history and statistics in-app only</li>
     </ul>
 
@@ -141,17 +148,20 @@
       <li><strong>Right to data portability</strong></li>
       <li><strong>Right to object to processing</strong></li>
     </ul>
-    <p>To exercise any right, contact us at <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a>. We will respond within 30 days.</p>
+    <h3>How to request deletion of your data</h3>
+    <p>To request deletion of the analytics or crash data associated with your device, email us at <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a> from the device in question or including your Firebase App Instance ID if you have it. We will action the request with Google and confirm within 30 days. You can also delete data yourself at any time:</p>
     <ul>
-      <li>To withdraw consent for Analytics or Crash Reporting: <em>Settings → Privacy &amp; Data</em> → toggle off the relevant switch.</li>
+      <li>To stop future Analytics or Crash Reporting collection: <em>Settings → Privacy &amp; Data</em> → toggle off the relevant switch.</li>
       <li>To change your ad consent choice: <em>Settings → Privacy &amp; Data → Manage Ad Preferences</em>.</li>
+      <li>To delete all locally stored history and statistics: <em>Settings → Privacy &amp; Data → Delete All History</em>.</li>
     </ul>
+    <p>Because the app has no user accounts, we hold no profile to delete beyond the above.</p>
 
     <!-- 6 -->
     <h2>6. Data Retention</h2>
     <ul>
       <li><strong>Crashlytics data:</strong> retained by Google Firebase for 90 days</li>
-      <li><strong>Analytics data:</strong> retained by Google Firebase per their standard retention policy</li>
+      <li><strong>Analytics data:</strong> retained by Google Firebase for up to 14 months, per their configurable retention policy</li>
       <li><strong>Ad consent data:</strong> stored on-device by the Google UMP SDK</li>
       <li><strong>Local app data:</strong> retained until you delete it in-app (<em>Settings → Privacy &amp; Data</em>)</li>
     </ul>
