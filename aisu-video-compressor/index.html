@@ -72,6 +72,14 @@
       font-weight: 500;
     }
 
+    /* Dark theme: PrivacyPolicyScreen puts the class on <html>, because the app's theme can differ from the
+       system's. The colours are VervDarkColors. */
+    html.dark body { color: #ECECF6; background: #101024; }
+    html.dark .container { background: #1D1D3C; box-shadow: none; }
+    html.dark .meta { color: #A0A1C4; }
+    html.dark h2 { border-bottom-color: #2C2C52; }
+    html.dark a { color: #8AB4F8; }
+
     @media (max-width: 600px) {
       .container { padding: 28px 20px; }
       h1 { font-size: 1.4rem; }
@@ -82,7 +90,7 @@
   <div class="container">
 
     <h1>Privacy Policy — Aisu Video Compressor</h1>
-    <p class="meta">Last updated: August 13, 2026 &nbsp;·&nbsp; Developer: Aisu &nbsp;·&nbsp; Contact: <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a></p>
+    <p class="meta">Last updated: December 30, 2026 &nbsp;·&nbsp; Developer: Aisu &nbsp;·&nbsp; Contact: <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a></p>
 
     <!-- 1 -->
     <h2>1. Introduction</h2>
@@ -93,37 +101,37 @@
     <h2>2. Data We Collect</h2>
 
     <h3>a) Crash &amp; Diagnostic Data — Firebase Crashlytics</h3>
-    <p>We collect anonymised crash reports including device model, OS version, app version, and error stack traces. No video content, file names, or personally identifiable information is included.</p>
-    <p><strong>Consent:</strong> In regions where no consent framework requires prior opt-in (most countries), crash reporting is enabled by default. In regions where consent is legally required — such as the EEA, the UK, and Switzerland — it stays off until you choose to enable it. You can turn it off (or on) at any time in <em>Settings → Privacy &amp; Data</em>. Turning it off stops all future collection.</p>
+    <p>We collect anonymised crash reports including device model, OS version, app version, and error stack traces. No video or photo content, file names, or personally identifiable information is included.</p>
+    <p><strong>Consent:</strong> In regions where no consent framework requires prior opt-in (most countries), crash reporting is enabled by default. In regions where consent is legally required — such as the EEA, the UK, and Switzerland — it stays off until you choose to enable it. The app works out the region on your device, from the country of your SIM card, mobile network, and time zone. If it cannot tell, crash reporting stays off. You can turn it off (or on) at any time in <em>Settings → Privacy &amp; Data</em>. Turning it off stops all future collection.</p>
     <p><strong>Purpose:</strong> bug diagnosis and app stability improvements.</p>
 
     <h3>b) Usage Analytics — Firebase Analytics</h3>
-    <p>We collect anonymised usage events — such as which features you open, how far you get through compressing a video, and session duration — together with an approximate, city-level location that Google derives from your IP address. No video content, file names, or personally identifiable information is included.</p>
+    <p>We collect anonymised usage events — such as which features you open, how far you get through compressing a video or photo, and session duration — together with an approximate, city-level location that Google derives from your IP address. No video or photo content, file names, or personally identifiable information is included.</p>
     <p><strong>Consent:</strong> the same regional model as crash reporting above — enabled by default where no consent framework requires opt-in, off until you enable it where consent is legally required, and switchable at any time in <em>Settings → Privacy &amp; Data</em>.</p>
     <p><strong>Purpose:</strong> understanding which features are most useful so we can improve the app.</p>
 
-    <h3>c) Advertising Identifiers — Google AdMob / Google UMP (consent-based)</h3>
-    <p>The app shows advertisements via Google AdMob. On first launch and whenever you open "Manage Ad Preferences" in <em>Settings → Privacy &amp; Data</em>, a consent form managed by Google (IAB Transparency &amp; Consent Framework) is shown. Your choices determine whether personalised or non-personalised ads are served. If you choose personalised ads, Google may collect your Advertising ID (AAID) and IP-derived location to show relevant ads.</p>
-    <p>You can change your ad preferences at any time via <em>Settings → Privacy &amp; Data → Manage Ad Preferences</em>.</p>
+    <h3>c) Advertising — None Since Version 0.4.0</h3>
+    <p>The app shows no advertisements, contains no advertising software, and does not read your Advertising ID (AAID).</p>
+    <p>Versions older than 0.4.0 show advertisements via Google AdMob. In those versions Google may collect your Advertising ID and IP-derived location, based on the choice you make in a consent form managed by Google, which you can change in the app's privacy settings. Updating the app ends this.</p>
 
     <h3>d) Purchase Information — Google Play Billing</h3>
     <p>If you buy Premium (a one-time purchase, not a subscription), the transaction is processed entirely by Google Play. We receive only a confirmation of your active purchase status. We never receive or store your payment details.</p>
 
-    <h3>e) Your Videos and Their Metadata — Processed On-Device Only</h3>
-    <p>The app reads the videos you select so it can compress or stabilize them, and — where you have granted media-location access — it can read a video's embedded location tag so it can preserve that information in the output file. All of this happens entirely on your device. Your videos, their contents, and their metadata are <strong>never</strong> uploaded to us or to any third party.</p>
-    <p>When you ask the app to free up space, it can move your <em>original</em> videos to your device's system trash. This is a local action performed through Android; trashed videos remain recoverable in your gallery's trash for about 30 days, and nothing is transmitted off the device.</p>
+    <h3>e) Your Videos, Photos, and Their Metadata — Processed On-Device Only</h3>
+    <p>The app reads the videos and photos you select so it can compress them, stabilize a video, or blur the faces in it. If you scan your library, it reads the videos and photos you gave it access to, to work out how much space they could save. Where you have granted media-location access, it can read the location tag embedded in a file so it can preserve that information in the output file. All of this, including finding faces, happens entirely on your device. Your videos and photos, their contents, and their metadata are <strong>never</strong> uploaded to us or to any third party.</p>
+    <p>When you ask the app to free up space, it can move your <em>original</em> videos and photos to your device's system trash. Trashed files remain recoverable in your gallery's trash for about 30 days.</p>
+    <p>The app can also delete files permanently, and only when you ask it to: when you choose permanent deletion instead of the trash, when you delete files on the app's trash page, and on Android 10 and older, which have no system trash. Permanently deleted files cannot be recovered. Moving and deleting files are local actions performed through Android, and nothing is transmitted off the device.</p>
 
     <h3>f) Locally Stored App Data</h3>
-    <p>Video file names, sizes, compression results, and history records are stored only in a local database on your device. This data is never transmitted to our servers or any third party. You can delete all history at any time via <em>Settings → Privacy &amp; Data → Delete All History</em>.</p>
+    <p>The file names and sizes of your videos and photos, compression results, and history records are stored only in a local database on your device. This data is never transmitted to our servers or any third party. You can delete all history at any time via <em>Settings → Delete All History</em>.</p>
 
     <!-- 3 -->
     <h2>3. How We Use Your Data</h2>
     <ul>
       <li><strong>Crash reports</strong> → fix bugs and improve stability</li>
       <li><strong>Analytics events</strong> → understand feature usage and improve the app</li>
-      <li><strong>Ad identifiers</strong> → serve advertisements (based on your consent choice)</li>
       <li><strong>Purchase status</strong> → unlock Premium features</li>
-      <li><strong>Your selected videos</strong> → compressed or stabilized on your device only; never uploaded</li>
+      <li><strong>Your videos and photos</strong> → processed on your device only; never uploaded</li>
       <li><strong>Local compression data</strong> → show your history and statistics in-app only</li>
     </ul>
 
@@ -132,7 +140,7 @@
     <p>We share data only with the following third-party service providers, each under its own privacy policy:</p>
     <ul>
       <li><strong>Google Firebase</strong> (Crashlytics &amp; Analytics) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></li>
-      <li><strong>Google AdMob</strong> (advertising) — <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">support.google.com/admob/answer/6128543</a></li>
+      <li><strong>Google AdMob</strong> (advertising, only in versions older than 0.4.0) — <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">support.google.com/admob/answer/6128543</a></li>
       <li><strong>Google Play</strong> (billing) — <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a></li>
     </ul>
     <p>We do not sell, rent, or trade your personal data to any third party.</p>
@@ -152,8 +160,7 @@
     <p>To request deletion of the analytics or crash data associated with your device, email us at <a href="mailto:aysum1914@gmail.com">aysum1914@gmail.com</a> from the device in question or including your Firebase App Instance ID if you have it. We will action the request with Google and confirm within 30 days. You can also delete data yourself at any time:</p>
     <ul>
       <li>To stop future Analytics or Crash Reporting collection: <em>Settings → Privacy &amp; Data</em> → toggle off the relevant switch.</li>
-      <li>To change your ad consent choice: <em>Settings → Privacy &amp; Data → Manage Ad Preferences</em>.</li>
-      <li>To delete all locally stored history and statistics: <em>Settings → Privacy &amp; Data → Delete All History</em>.</li>
+      <li>To delete all locally stored history and statistics: <em>Settings → Delete All History</em>.</li>
     </ul>
     <p>Because the app has no user accounts, we hold no profile to delete beyond the above.</p>
 
@@ -162,13 +169,12 @@
     <ul>
       <li><strong>Crashlytics data:</strong> retained by Google Firebase for 90 days</li>
       <li><strong>Analytics data:</strong> retained by Google Firebase for up to 14 months, per their configurable retention policy</li>
-      <li><strong>Ad consent data:</strong> stored on-device by the Google UMP SDK</li>
-      <li><strong>Local app data:</strong> retained until you delete it in-app (<em>Settings → Privacy &amp; Data</em>)</li>
+      <li><strong>Local app data:</strong> retained until you delete it in-app (<em>Settings → Delete All History</em>)</li>
     </ul>
 
     <!-- 7 -->
     <h2>7. International Data Transfers</h2>
-    <p>Firebase and AdMob are services operated by Google LLC, headquartered in the United States. Data transferred outside the EU/EEA is subject to Google's Standard Contractual Clauses, providing GDPR-equivalent protection.</p>
+    <p>Firebase is a service operated by Google LLC, headquartered in the United States. Data transferred outside the EU/EEA is subject to Google's Standard Contractual Clauses, providing GDPR-equivalent protection.</p>
 
     <!-- 8 -->
     <h2>8. Children</h2>
